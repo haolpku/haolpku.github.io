@@ -73,4 +73,4 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
 
 - **Area Chair**, [ACL Rolling Review (ARR)](https://aclrollingreview.org/) · 2026
 - **Session Chair**, WWW 2026 · Long-Context & Document Understanding
-- **Reviewer**: NeurIPS, ICLR, ICML, AAAI, CVPR, ICCV, ACM MM
+- **Reviewer**: NeurIPS, ICLR, ICML, AAAI, CVPR, ICCV, ACM MM, KDD, WWW

@@ -69,4 +69,4 @@ translation_label: EN
 
 - **领域主席（Area Chair）**，[ACL Rolling Review（ARR）](https://aclrollingreview.org/) · 2026 年
 - **分会场主席（Session Chair）**，WWW 2026 · Long-Context & Document Understanding（长上下文与文档理解）
-- **审稿人（Reviewer）**：NeurIPS、ICLR、ICML、AAAI、CVPR、ICCV、ACM MM
+- **审稿人（Reviewer）**：NeurIPS、ICLR、ICML、AAAI、CVPR、ICCV、ACM MM、KDD、WWW
