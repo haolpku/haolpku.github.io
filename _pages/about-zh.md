@@ -16,52 +16,6 @@ translation_label: EN
 
 **竞赛获奖：** 🥇 [GOAI 2026 Agent Infra 赛道冠军](https://www.goaihz.com/) · 🥇 [ICML 2025 SeePhys Challenge 冠军](https://arxiv.org/abs/2509.06079) · 🥇 [BAAI LIC Challenge 2025，Track 2 一等奖](https://www.datafountain.cn/competitions/1098)
 
-## 欢迎交流
-
-<section class="connect-panel" aria-label="交流方向">
-  <div class="connect-grid">
-    <article class="connect-card">
-      <header class="connect-card__header">
-        <span class="connect-card__icon" aria-hidden="true"><i class="fa-solid fa-users"></i></span>
-        <div>
-          <span class="connect-card__eyebrow">认识同行</span>
-          <h3>我希望认识</h3>
-        </div>
-      </header>
-      <ul class="connect-card__list">
-        <li><strong>AI 数据与模型训练</strong><span>大模型训练、Post-training 与 Agent 方向的研究者和工程师</span></li>
-        <li><strong>模型与产品团队</strong><span>模型公司、Agent 产品团队与企业 AI 负责人</span></li>
-        <li><strong>AI 创业者</strong><span>正在经历 ToB 落地、商业化和团队建设的同行</span></li>
-        <li><strong>未来的研究伙伴</strong><span>对 PKU-DCAI Lab 科研实习或读研感兴趣的同学</span></li>
-      </ul>
-    </article>
-
-    <article class="connect-card">
-      <header class="connect-card__header">
-        <span class="connect-card__icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
-        <div>
-          <span class="connect-card__eyebrow">交流话题</span>
-          <h3>我们可以聊</h3>
-        </div>
-      </header>
-      <ul class="connect-card__list">
-        <li><strong>数据飞轮</strong><span>大模型与 Agent 数据的生成、筛选、验证及训练闭环</span></li>
-        <li><strong>AI 数据公司创业</strong><span>产品落地、企业交付与商业化经验</span></li>
-        <li><strong>开源系统</strong><span>DataFlow、DataFlex、DataMind 及其背后的思考</span></li>
-        <li><strong>PKU-DCAI Lab</strong><span>科研实习与读研机会</span></li>
-      </ul>
-    </article>
-  </div>
-
-  <div class="connect-callout">
-    <p>如果你也在做 AI 数据、大模型或 Agent，或者对 PKU-DCAI Lab 感兴趣，欢迎来聊聊～希望认识一些能长期交流、一起做事的朋友。</p>
-    <div class="connect-actions">
-      <span class="connect-action connect-action--static"><i class="fa-brands fa-weixin" aria-hidden="true"></i><span><small>微信</small>13241935113</span></span>
-      <a class="connect-action" href="mailto:hao.liang@stu.pku.edu.cn"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><small>邮箱</small>hao.liang@stu.pku.edu.cn</span></a>
-    </div>
-  </div>
-</section>
-
 ## 最新动态
 
 <div class="news-list homepage-scroll" role="region" aria-label="最新动态" tabindex="0" markdown="1">

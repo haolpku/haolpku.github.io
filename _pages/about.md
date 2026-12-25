@@ -18,52 +18,6 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
 
 **Competition highlights:** 🥇 [GOAI 2026 Agent Infra Track — Champion](https://www.goaihz.com/) · 🥇 [ICML 2025 SeePhys Challenge — 1st Place](https://arxiv.org/abs/2509.06079) · 🥇 [BAAI LIC Challenge 2025, Track 2 — First Prize](https://www.datafountain.cn/competitions/1098)
 
-## Let's Connect
-
-<section class="connect-panel" aria-label="Ways to connect">
-  <div class="connect-grid">
-    <article class="connect-card">
-      <header class="connect-card__header">
-        <span class="connect-card__icon" aria-hidden="true"><i class="fa-solid fa-users"></i></span>
-        <div>
-          <span class="connect-card__eyebrow">Community</span>
-          <h3>Who I'd like to meet</h3>
-        </div>
-      </header>
-      <ul class="connect-card__list">
-        <li><strong>AI data & model training</strong><span>Researchers and engineers working on post-training and agents</span></li>
-        <li><strong>Model & product teams</strong><span>Foundation-model companies, agent teams, and enterprise AI leaders</span></li>
-        <li><strong>AI founders</strong><span>Builders navigating ToB adoption, commercialization, and team growth</span></li>
-        <li><strong>Future researchers</strong><span>Students interested in PKU-DCAI Lab internships or graduate study</span></li>
-      </ul>
-    </article>
-
-    <article class="connect-card">
-      <header class="connect-card__header">
-        <span class="connect-card__icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
-        <div>
-          <span class="connect-card__eyebrow">Conversation</span>
-          <h3>What we can discuss</h3>
-        </div>
-      </header>
-      <ul class="connect-card__list">
-        <li><strong>Data flywheels</strong><span>Generation, selection, verification, and closed-loop training</span></li>
-        <li><strong>Building an AI data company</strong><span>Products, enterprise delivery, and commercialization</span></li>
-        <li><strong>Open-source systems</strong><span>DataFlow, DataFlex, DataMind, and the ideas behind them</span></li>
-        <li><strong>PKU-DCAI Lab</strong><span>Research internships and graduate study opportunities</span></li>
-      </ul>
-    </article>
-  </div>
-
-  <div class="connect-callout">
-    <p>If you are working on AI data, large models, or agents—or are interested in PKU-DCAI Lab—let's connect. I hope to meet people with whom I can exchange ideas, build things, and collaborate over the long term.</p>
-    <div class="connect-actions">
-      <span class="connect-action connect-action--static"><i class="fa-brands fa-weixin" aria-hidden="true"></i><span><small>WeChat</small>13241935113</span></span>
-      <a class="connect-action" href="mailto:hao.liang@stu.pku.edu.cn"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><small>Email</small>hao.liang@stu.pku.edu.cn</span></a>
-    </div>
-  </div>
-</section>
-
 ## News
 
 <div class="news-list homepage-scroll" role="region" aria-label="News" tabindex="0" markdown="1">
