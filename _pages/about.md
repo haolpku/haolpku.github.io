@@ -10,9 +10,9 @@ redirect_from:
   - /about.html
 ---
 
-I am Hao Liang (梁昊), a Ph.D. candidate at Center for Data Science, [Peking University](https://www.pku.edu.cn/), jointly affiliated with [Zhongguancun Academy](https://www.bza.edu.cn/). I expect to graduate in **2028**. I am a **two-time recipient of the President's Scholarship at Peking University** and received the **National Scholarship in 2026**. I am fortunate to be supervised by Prof. [Wentao Zhang](https://zwt233.github.io/) and Prof. [Bin Dong](http://faculty.bicmr.pku.edu.cn/~dongbin/), and to work closely with Prof. [Bin Cui](https://cuibinpku.github.io/) and Prof. [Weinan E](https://web.math.princeton.edu/~weinan/).
+I am Hao Liang (梁昊), a Ph.D. candidate at Center for Data Science, [Peking University](https://www.pku.edu.cn/), jointly affiliated with [Zhongguancun Academy](https://www.bza.edu.cn/). I expect to graduate in **2028**. I am a **two-time recipient of the President's Scholarship at Peking University** and received the **National Scholarship in 2026**. I am advised by Prof. [Wentao Zhang](https://zwt233.github.io/) and Prof. [Bin Dong](http://faculty.bicmr.pku.edu.cn/~dongbin/).
 
-Prior to this, I received my bachelor's degree from [Beijing Institute of Technology](https://www.bit.edu.cn/), where I was awarded the Xu Teli Scholarship (the highest honor of BIT) and the National Scholarship. I also visited the [University of Oxford](https://www.ox.ac.uk/), working with Prof. [Ismail Ilkan Ceylan](https://www.cs.ox.ac.uk/people/ismaililkan.ceylan/) and Prof. [Michael Bronstein](https://www.cs.ox.ac.uk/people/michael.bronstein/).
+Prior to this, I received my bachelor's degree from [Beijing Institute of Technology](https://www.bit.edu.cn/), where I was awarded the Xu Teli Scholarship (the highest honor of BIT) and the National Scholarship.
 
 **Research impact:** [Google Scholar](https://scholar.google.com/citations?hl=en&user=HgapY3sAAAAJ) · **{{ site.data.scholar_metrics.citation_count }} citations** · **h-index {{ site.data.scholar_metrics.h_index }}** *(as of {{ site.data.scholar_metrics.checked_on | date: "%B %-d, %Y" }})*
 
@@ -73,4 +73,4 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
 
 - **Area Chair**, [ACL Rolling Review (ARR)](https://aclrollingreview.org/) · 2026
 - **Session Chair**, WWW 2026 · Long-Context & Document Understanding
-- **Reviewer** for major AI conferences
+- **Reviewer**: NeurIPS, ICLR, ICML, AAAI, CVPR, ICCV, ACM MM
