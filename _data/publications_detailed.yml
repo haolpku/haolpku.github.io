@@ -61,16 +61,6 @@
   scholar_id: "ULOm3_A8WrAC"
   summary: "A benchmark for retrieving relevant moments from long videos under multimodal context, designed to expose the temporal and cross-modal limitations of current retrieval systems."
 
-- title: "Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL"
-  selected: true
-  authors: "Qifeng Cai*, Hao Liang*, Chang Xu*, Tao Xie, Wentao Zhang, Bin Cui"
-  venue: "ICDE 2026"
-  year: "2026"
-  note: "Co-first author · Oral"
-  paper_url: "https://arxiv.org/abs/2511.10192"
-  scholar_id: "IWHjjKOFINEC"
-  summary: "A SQL-aware data augmentation framework that generates structurally valid and diverse training examples to improve robustness in text-to-SQL systems."
-
 - title: "Let's Verify Math Questions Step by Step"
   selected: true
   authors: "Chengyu Shen*, Zhen Hao Wong*, Runming He*, Hao Liang*, Meiyi Qiang, Zimo Meng, Zhengyang Zhao, Bohan Zeng, Zhengzhou Zhu, Bin Cui, Wentao Zhang"
