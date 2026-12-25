@@ -14,92 +14,20 @@ translation_label: EN
 
 **学术影响力：** [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=HgapY3sAAAAJ) · **{{ site.data.scholar_metrics.citation_count }} 次引用** · **h-index {{ site.data.scholar_metrics.h_index }}** *（截至 {{ site.data.scholar_metrics.checked_on | date: "%Y 年 %-m 月 %-d 日" }}）*
 
-**竞赛获奖：** 🥇 [GOAI 2026 Agent Infra 赛道冠军](https://www.goaihz.com/) · 🥇 [ICML 2025 SeePhys Challenge 冠军](https://arxiv.org/abs/2509.06079) · 🥇 [BAAI LIC Challenge 2025，Track 2 一等奖](https://www.datafountain.cn/competitions/1098)
-
 ## 最新动态
 
-<div class="news-list homepage-scroll" role="region" aria-label="最新动态" tabindex="0" markdown="1">
+<div class="news-list" markdown="1">
 
-- **2026 年 11 月** 获得北京中关村学院 **“创新突破臻益奖学金”**（人民币 5 万元）。
-- **2026 年 11 月** **DataFlex** 项目获得 [第四届开放原子大赛·2026 开源行业解决方案创新赛](https://www.oschina.net/oa2026/) **开源基础软件与解决方案赛道三等奖**。
-- **2026 年 11 月** **DataFlow** 项目（参赛名 **DataFlow-Agent**）获得 [2026 上海开源软件应用创新大赛](https://www.oschina.net/os2026/winners) **开源 AI 工具赛道第一名（一等奖）**。
-- **2026 年 10 月** 担任 [ACL Rolling Review（ARR）](https://aclrollingreview.org/) **领域主席（Area Chair）**。
-- **2026 年 9 月** 团队获 [GOAI 全球开源人工智能挑战赛](https://www.goaihz.com/) **Agent Infra 赛道冠军**。
-- **2026 年 9 月** 获得 **国家奖学金**。
-- **2026 年 9 月** [OmniEdu 论文](https://huggingface.co/papers/2609.23088)登顶 Hugging Face Daily Papers 榜单，排名 **第 1 名**。
-- **2026 年 9 月** [DataFlex-RL 论文](https://huggingface.co/papers/2609.06107)登上 Hugging Face Daily Papers 榜单，排名 **第 2 名**。
-- **2026 年 7 月** [DataPrep-Bench 论文](https://huggingface.co/papers/2607.20465)登上 [7 月 27 日 Hugging Face Daily Papers 榜单](https://huggingface.co/papers/date/2026-07-27) **第 1 名**。
-- **2026 年 7 月** [K12-KGraph 项目](https://huggingface.co/papers/2605.09635)在“模塑申城语料普惠计划之 MinerU 前沿语料与数据智能挑战赛”**AGI4S 前沿语料赛道**中获得 **二等奖**。
-- **2026 年 7 月** [K12-KGraph 论文](https://huggingface.co/papers/2605.09635)登上 Hugging Face Daily Papers 榜单 **第 2 名**。
-- **2026 年 7 月** [DataFlow-Harness 论文](https://huggingface.co/papers/2607.16617)登上 Hugging Face Daily Papers 榜单 **第 2 名**。
-- **2026 年 5 月** 连续第二年获得 **北京大学校长奖学金**。
-- **2026 年 4 月** [DataFlex 技术报告](https://huggingface.co/papers/2603.26164)登顶当日 Hugging Face Daily Papers 榜单。
-- **2025 年 12 月** [DataFlow 技术报告](https://huggingface.co/papers/2512.16676)同时登顶 Hugging Face Daily 与 Weekly Paper Charts。
-- **2025 年 9 月** 团队获 [ICML 2025 SeePhys Challenge](https://arxiv.org/abs/2509.06079) **冠军**。
-- **2025 年 8 月** 团队获 [BAAI LIC Challenge 2025，Track 2](https://www.datafountain.cn/competitions/1098) **一等奖**。
-- **2025 年 6 月** 获得 **北京大学校长奖学金**。
+- **2026 年 11 月** DataFlow（参赛名 DataFlow-Agent）获[上海开源软件应用创新大赛](https://www.oschina.net/os2026/winners)开源 AI 工具赛道第一名。
+- **2026 年 9 月** 团队获 [GOAI 全球开源人工智能挑战赛](https://www.goaihz.com/) Agent Infra 赛道冠军。
+- **2026 年 9 月** [OmniEdu](https://huggingface.co/papers/2609.23088) 登顶 Hugging Face Daily Papers 榜单。
+- **2026 年 4 月** [DataFlex](https://huggingface.co/papers/2603.26164) 登顶 Hugging Face Daily Papers 榜单。
 
 </div>
 
 ## 研究方向
 
-<section class="research-overview" aria-label="研究方向">
-  <div class="research-intro">
-    <span class="research-intro__label">Data-Centric AI</span>
-    <p>我的研究聚焦数据合成与训练、面向垂域任务的数据递归自我改进，以及以数据为中心的 AI 在教育和科学中的应用。完整背景可参考我们关于<a href="https://link.springer.com/article/10.1007/s11390-026-5948-8">文本数据</a>和<a href="https://arxiv.org/abs/2405.16640">多模态数据</a>的综述。</p>
-  </div>
-
-  <div class="research-grid">
-    <article class="research-card research-card--primary">
-      <span class="research-card__number" aria-hidden="true">01</span>
-      <header class="research-card__header">
-        <h3>数据合成与训练</h3>
-        <span class="research-card__badge">主要方向</span>
-      </header>
-      <p>通过数据验证、动态选择、混合和重加权，连接定向数据合成与模型训练。研究如何从训练反馈中识别数据缺口，指导下一轮数据生成与修正，逐步形成数据自进化闭环。</p>
-      <div class="research-card__links">
-        <a href="https://github.com/OpenDCAI/DataFlow">DataFlow</a>
-        <a href="https://github.com/OpenDCAI/DataFlex">DataFlex</a>
-        <a href="https://arxiv.org/abs/2603.14712">概念性论文</a>
-      </div>
-    </article>
-
-    <article class="research-card">
-      <span class="research-card__number" aria-hidden="true">02</span>
-      <header class="research-card__header"><h3>数据递归自我改进</h3></header>
-      <p>我研究如何用递归自我改进（RSI）帮助模型解决垂域中的实际问题：从训练与真实任务的反馈中识别能力缺口，定向生成与验证数据，再用垂域评测检验每轮迭代是否让模型表现更好。</p>
-      <div class="research-card__links research-card__links--projects">
-        <a href="https://github.com/OpenDCAI/DataFlow">DataFlow</a>
-        <a href="https://github.com/OpenDCAI/DataFlex">DataFlex</a>
-        <a href="https://github.com/haolpku/DataFlow-RSI">DataFlow-RSI</a>
-      </div>
-    </article>
-
-    <article class="research-card">
-      <span class="research-card__number" aria-hidden="true">03</span>
-      <header class="research-card__header"><h3>数学与科学教育 AI</h3></header>
-      <p>面向数学与科学教育，我构建与课程对齐的数据集、评测基准和模型。我研究模型如何串联课程中的学科概念、结合视觉证据推理，并向学习者解释推理过程。</p>
-      <div class="research-card__links">
-        <a href="https://huggingface.co/papers/2609.23088">OmniEdu</a>
-        <a href="https://huggingface.co/papers/2605.09635">K12-KGraph</a>
-        <a href="https://dl.acm.org/doi/abs/10.1145/3746027.3758240">MathScape</a>
-      </div>
-    </article>
-
-    <article class="research-card">
-      <span class="research-card__number" aria-hidden="true">04</span>
-      <header class="research-card__header"><h3>面向科学的 DCAI</h3></header>
-      <p>面向数学与科学推理，构建可验证的数据集与评测基准，支持 AI 辅助科学发现。重点关注合成数学数据质量、逐步推理验证及 <a href="https://lean-lang.org/">Lean</a> 形式化推理。</p>
-      <div class="research-card__links">
-        <a href="https://arxiv.org/abs/2502.19058">MathDebugger</a>
-        <a href="https://arxiv.org/abs/2505.13903">数学验证</a>
-        <a href="https://aclanthology.org/2025.acl-long.689/">MM-Verify</a>
-      </div>
-    </article>
-  </div>
-
-  <p class="research-footnote">已在 CCF-A 类会议发表 <strong>10+ 篇一作或共同一作论文</strong> · 获 NDBC <strong>萨师煊优秀学生论文奖</strong></p>
-</section>
+**Coding**（智能编程） · **Coding for Science**（面向科学研究的智能编程）
 
 ## 开源项目
 
@@ -166,22 +94,4 @@ translation_label: EN
 
 - **领域主席（Area Chair）**，[ACL Rolling Review（ARR）](https://aclrollingreview.org/) · 2026 年
 - **分会场主席（Session Chair）**，WWW 2026 · Long-Context & Document Understanding（长上下文与文档理解）
-
-## 荣誉与奖项
-
-<section class="honors-timeline homepage-scroll" aria-label="荣誉与奖项时间线" tabindex="0">
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3>创新突破臻益奖学金</h3><p>北京中关村学院 · 人民币 5 万元</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3><a href="https://www.oschina.net/oa2026/">DataFlex · 三等奖</a></h3><p>第四届开放原子大赛·2026 开源行业解决方案创新赛 · 开源基础软件与解决方案赛道</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3><a href="https://www.oschina.net/os2026/winners">DataFlow · 开源 AI 工具赛道第一名（一等奖）</a></h3><p>2026 上海开源软件应用创新大赛 · 参赛名 DataFlow-Agent</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3><a href="https://www.goaihz.com/">GOAI 2026 Agent Infra 赛道冠军</a></h3><p>全球开源人工智能挑战赛</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3>国家奖学金</h3><p>北京大学</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3>校长奖学金</h3><p>北京大学 · 连续第二年</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2026</span><div class="honor-entry__content"><h3><a href="https://huggingface.co/papers/2605.09635">K12-KGraph · 二等奖</a></h3><p>MinerU 前沿语料与数据智能挑战赛 · AGI4S 前沿语料赛道</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2025</span><div class="honor-entry__content"><h3>校长奖学金</h3><p>北京大学</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2025</span><div class="honor-entry__content"><h3><a href="https://arxiv.org/abs/2509.06079">ICML 2025 SeePhys Challenge 冠军</a></h3><p>多模态科学推理竞赛 · 第 1 名</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2025</span><div class="honor-entry__content"><h3><a href="https://www.datafountain.cn/competitions/1098">BAAI LIC Challenge 2025，Track 2 一等奖</a></h3><p>北京智源人工智能研究院</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2025</span><div class="honor-entry__content"><h3>兴业奖学金</h3><p>北京大学</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2025</span><div class="honor-entry__content"><h3>萨师煊优秀学生论文奖</h3><p>NDBC</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2023</span><div class="honor-entry__content"><h3>徐特立奖学金</h3><p>北京理工大学 · 最高荣誉</p></div></article>
-  <article class="honor-entry"><span class="honor-entry__year">2020</span><div class="honor-entry__content"><h3>国家奖学金</h3><p>北京理工大学</p></div></article>
-</section>
+- **审稿人（Reviewer）**，人工智能领域多个主要国际会议
