@@ -27,7 +27,9 @@ translation_label: EN
 
 ## 研究方向
 
-**Coding**（智能编程） · **Coding for Science**（面向科学研究的智能编程）
+**Data-Centric AI（以数据为中心的人工智能）**：我研究如何从模型训练和评测中发现数据缺口，针对性地合成、筛选和配比训练数据，并通过下游任务检验哪些数据真正有效。
+
+**Coding（智能编程）**：我关注编程智能体如何在真实代码库和终端环境中定位问题、修改代码。我研究如何利用测试结果和执行轨迹构造训练任务，让智能体从失败中学习。
 
 ## 开源项目
 
@@ -50,7 +52,7 @@ translation_label: EN
       <div class="oss-project__title"><h3><a href="https://github.com/OpenDCAI/DataFlex">DataFlex</a></h3><a href="https://github.com/OpenDCAI/DataFlex" aria-label="DataFlex stars"><img src="https://img.shields.io/github/stars/OpenDCAI/DataFlex?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="DataFlex stars"></a></div>
       <span class="oss-project__role">主导设计</span>
     </div>
-    <div class="oss-project__body"><p><em>Data Select · Mix · Reweight—right in the LLM training loop.</em> 构建在 LLaMA-Factory 之上的数据中心动态训练框架。</p></div>
+    <div class="oss-project__body"><p>在大模型训练过程中对比数据选择、动态配比和样本重加权策略的统一框架。</p></div>
   </article>
 
   <article class="oss-project">
@@ -60,33 +62,6 @@ translation_label: EN
       <span class="oss-project__role">第一作者</span>
     </div>
     <div class="oss-project__body"><p>面向 K–12 学习与教学的 4B、9B、27B 开源模型，配套发布与课程对齐的数据、训练代码及评测工具。</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">04</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/OpenDCAI/DataMind">DataMind</a></h3><a href="https://github.com/OpenDCAI/DataMind" aria-label="DataMind stars"><img src="https://img.shields.io/github/stars/OpenDCAI/DataMind?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="DataMind stars"></a></div>
-      <span class="oss-project__role">主导设计</span>
-    </div>
-    <div class="oss-project__body"><p><em>Store at inference time. Retrieve with evidence.</em> 面向 Agent 的共享数据平面，统一连接 RAG、数据库、知识图谱、Skills 与持久化 Memory。</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">05</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/hiyouga/LLaMA-Factory">LLaMA-Factory</a></h3><a href="https://github.com/hiyouga/LLaMA-Factory" aria-label="LLaMA-Factory stars"><img src="https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="LLaMA-Factory stars"></a></div>
-      <span class="oss-project__role">参与贡献</span>
-    </div>
-    <div class="oss-project__body"><p>参与统一大模型微调框架的数据模块设计。</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">06</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/camel-ai/camel">CAMEL</a></h3><a href="https://github.com/camel-ai/camel" aria-label="CAMEL stars"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="CAMEL stars"></a></div>
-      <span class="oss-project__role">生态集成</span>
-    </div>
-    <div class="oss-project__body"><p>将 DataFlow 集成至 CAMEL 数据管线，支持 Agent 驱动的数据工作流。</p></div>
   </article>
 </section>
 

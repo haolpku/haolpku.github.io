@@ -29,7 +29,9 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
 
 ## Research Interests
 
-**Coding** · **Coding for Science**
+**Data-Centric AI.** I study how training and evaluation reveal gaps in a model’s training data. I use that feedback to guide data synthesis, selection, and mixing, then measure which changes improve downstream performance.
+
+**Coding.** I study how coding agents diagnose and fix bugs in real codebases using the terminal. I’m especially interested in turning failed tests and execution traces into training tasks that help agents learn from their mistakes.
 
 ## Open-Source Contributions
 
@@ -53,7 +55,7 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
       <span class="oss-project__role">Lead designer</span>
     </div>
     <div class="oss-project__body">
-      <p><em>Data Select · Mix · Reweight—right in the LLM training loop.</em> A data-centric dynamic training framework built on LLaMA-Factory.</p>
+      <p>A framework for comparing data selection, mixing, and sample reweighting strategies during LLM training.</p>
     </div>
   </article>
 
@@ -64,33 +66,6 @@ Prior to this, I received my bachelor's degree from [Beijing Institute of Techno
       <span class="oss-project__role">First author</span>
     </div>
     <div class="oss-project__body"><p>Open 4B, 9B, and 27B models for K–12 learning and teaching, with curriculum-aligned data, training code, and evaluation tools.</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">04</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/OpenDCAI/DataMind">DataMind</a></h3><a href="https://github.com/OpenDCAI/DataMind" aria-label="DataMind stars"><img src="https://img.shields.io/github/stars/OpenDCAI/DataMind?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="DataMind stars"></a></div>
-      <span class="oss-project__role">Lead designer</span>
-    </div>
-    <div class="oss-project__body"><p><em>Store at inference time. Retrieve with evidence.</em> A shared data plane for agents spanning RAG, databases, knowledge graphs, Skills, and durable Memory.</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">05</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/hiyouga/LLaMA-Factory">LLaMA-Factory</a></h3><a href="https://github.com/hiyouga/LLaMA-Factory" aria-label="LLaMA-Factory stars"><img src="https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="LLaMA-Factory stars"></a></div>
-      <span class="oss-project__role">Contributor</span>
-    </div>
-    <div class="oss-project__body"><p>Contributed to the data module design of the unified large-model fine-tuning framework.</p></div>
-  </article>
-
-  <article class="oss-project">
-    <span class="oss-project__index" aria-hidden="true">06</span>
-    <div class="oss-project__identity">
-      <div class="oss-project__title"><h3><a href="https://github.com/camel-ai/camel">CAMEL</a></h3><a href="https://github.com/camel-ai/camel" aria-label="CAMEL stars"><img src="https://img.shields.io/github/stars/camel-ai/camel?style=flat&amp;logo=github&amp;label=stars&amp;color=181717" alt="CAMEL stars"></a></div>
-      <span class="oss-project__role">Integration</span>
-    </div>
-    <div class="oss-project__body"><p>Integrated DataFlow into CAMEL's data pipeline for agent-driven data workflows.</p></div>
   </article>
 </section>
 
