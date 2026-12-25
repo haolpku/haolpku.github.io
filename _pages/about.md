@@ -14,8 +14,6 @@ I am Hao Liang (梁昊), a Ph.D. candidate at Center for Data Science, [Peking U
 
 Prior to this, I received my bachelor's degree from [Beijing Institute of Technology](https://www.bit.edu.cn/), where I was awarded the Xu Teli Scholarship (the highest honor of BIT) and the National Scholarship.
 
-**Research impact:** [Google Scholar](https://scholar.google.com/citations?hl=en&user=HgapY3sAAAAJ) · **{{ site.data.scholar_metrics.citation_count }} citations** · **h-index {{ site.data.scholar_metrics.h_index }}** *(as of {{ site.data.scholar_metrics.checked_on | date: "%B %-d, %Y" }})*
-
 ## News
 
 <div class="news-list" markdown="1">

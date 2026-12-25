@@ -12,8 +12,6 @@ translation_label: EN
 
 本科毕业于[北京理工大学](https://www.bit.edu.cn/)，曾获徐特立奖学金（北京理工大学最高荣誉）和国家奖学金。
 
-**学术影响力：** [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=HgapY3sAAAAJ) · **{{ site.data.scholar_metrics.citation_count }} 次引用** · **h-index {{ site.data.scholar_metrics.h_index }}** *（截至 {{ site.data.scholar_metrics.checked_on | date: "%Y 年 %-m 月 %-d 日" }}）*
-
 ## 最新动态
 
 <div class="news-list" markdown="1">
